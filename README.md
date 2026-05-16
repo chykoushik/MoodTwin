@@ -2,7 +2,7 @@
 
 > Persona-Conditioned Music Emotion Prediction Validated in Depression and Parkinson's Disease
 
-MoodTwin predicts how a specific listener emotionally responds to music based on their psychological and neurological profile. The system combines music perception neuroscience, affective computing, audio signal analysis, and neural prediction. It models individual differences using an eight-dimensional persona vector grounded in Carraturo et al. 2025 and validates predictions against real clinical data from depression and Parkinson's disease populations.
+MoodTwin predicts how a specific listener emotionally responds to music based on their psychological and neurological profile. The system combines music perception neuroscience, affective computing, audio signal analysis, and neural prediction. It models individual differences using an eight-dimensional persona vector grounded in Carraturo et al. 2025 and UPDRS-III motor scores, then validates predictions against real clinical data from depression and Parkinson's disease populations.
 
 ## Overview
 
