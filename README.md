@@ -6,7 +6,7 @@ MoodTwin predicts how a specific listener emotionally responds to music based on
 
 ## Overview
 
-1. Extracts an eight-dimensional persona vector from Carraturo et al. 2025 covering musical expertise, openness, empathy, age, depression, western music exposure, mood, and motor impairment
+1. Extracts an eight-dimensional persona vector. Seven dimensions are grounded in Carraturo et al. 2025 covering musical expertise, openness, empathy, age, depression, western music exposure, and mood. The eighth dimension, motor impairment, is added as a clinical extension for Parkinson's disease populations derived from UPDRS-III motor scores.
 2. Appends explicit major-minor mode binary and normalized tempo to 261 OpenSMILE audio features yielding 263 features per song
 3. Detects key and mode for all DEAM songs using the Krumhansl-Schmuckler algorithm
 4. Expands DEAM with 8 synthetic personas per song and adjusts valence and arousal labels using literature-derived weights
@@ -204,6 +204,7 @@ AMP-PD, kaggle.com/competitions/amp-parkinsons-disease-progression-prediction
 8. Balkwill LL, Thompson WF. A cross-cultural investigation of the perception of emotion in music. Music Perception. 1999;17(1):43-64.
 9. Punkanen M et al. Biased emotional preferences in depression. Music and Medicine. 2011;3(2):114-120.
 10. Hunter PG et al. Mixed affective responses to music with conflicting cues. Cognition and Emotion. 2008;22(2):327-352.
+11. Thaut MH et al. Rhythmic auditory stimulation in rehabilitation of movement disorders: a review of current research. Music Perception. 2010;27(4):263--269.
 
 ## License
 
