@@ -1,0 +1,7 @@
+dimension,value,paper_says,model_output,agreement
+expertise,high,"high expertise → sharp valence discrimination (positive V), arousal sensitivity, emotion joy/calm, selective high liking",V:+0.402 A:+0.313 E:joy L:0.74 | 0 neg-V songs,CONSISTENT
+depression,moderate,"high depression → lower valence than average, reduced arousal, sadness/tense emotion dominant, lower liking scores",V:+0.402 A:+0.313 E:joy L:0.74 | all-V mean -0.050,UNCLEAR
+openness,low,"low openness → avoids negative valence, prefers calm low arousal, joy/calm dominant, only clearly liked songs",V:+0.402 A:+0.313 E:joy L:0.74 | 0 neg-V | L-std 0.09,CONSISTENT
+empathy,low,"low empathy → muted valence/arousal range, calm emotion dominant, moderate uniform liking, avoids emotional extremes",V:+0.402 A:+0.313 E:joy L:0.74 | V-range +0.38~+0.48,PARTLY CONSISTENT
+acculturation,full,"full western exposure → strong major=happy link: positive valence, moderate-high arousal, joy/calm emotion, higher liking",V:+0.402 A:+0.313 E:joy L:0.74 | 0 neg-V songs,CONSISTENT
+mood,positive,"positive mood → higher valence and arousal, joy/calm emotion dominant, higher liking scores",V:+0.402 A:+0.313 E:joy L:0.74,CONSISTENT

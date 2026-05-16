@@ -1,0 +1,11 @@
+,0
+pcm_fftMag_mfcc_sma[1]_amean,0.5338164054736008
+logHNR_sma_stddev,0.49092311356399143
+audspec_lengthL1norm_sma_de_stddev,0.48524026549482
+audspec_lengthL1norm_sma_amean,0.4325813283158102
+pcm_zcr_sma_amean,0.4241596471949592
+pcm_fftMag_spectralRollOff90.0_sma_de_stddev,0.421058004067411
+pcm_fftMag_spectralVariance_sma_amean,0.41888866096316346
+pcm_fftMag_spectralRollOff90.0_sma_amean,0.4181530040637213
+pcm_fftMag_spectralRollOff90.0_sma_stddev,0.4100925708380789
+pcm_fftMag_spectralFlux_sma_de_stddev,0.410025884036723

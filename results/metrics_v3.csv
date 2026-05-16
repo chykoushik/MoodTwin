@@ -1,0 +1,2 @@
+mse_valence,mae_valence,r2_valence,pearson_valence,mse_arousal,mae_arousal,r2_arousal,pearson_arousal,mse_liking,mae_liking,r2_liking,pearson_liking,acc_perceived,audio_features,persona_dims,mode_explicit,tempo_attention
+0.0075979736,0.06789618,0.92544067,0.9626818,0.009820212,0.07870492,0.9091796,0.9554703,0.001150639,0.026806237,0.9088435,0.95507884,0.9523468290935149,263,8,True,True

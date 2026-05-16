@@ -1,0 +1,2 @@
+years_training,openness_score,empathy_score,age,beck_score,western_exposure,mood,detected_mean_valence,detected_mean_happy,detected_mean_sad,detected_mean_negative,detected_mean_surprise,detected_valence_std,analyzed_frames
+5,54.55,57.1,25,13.76,medium,neutral,-0.0179,0.2964,0.0891,0.3143,0.004,0.5731,14

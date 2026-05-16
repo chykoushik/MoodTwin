@@ -1,0 +1,2 @@
+mse_valence,mae_valence,r2_valence,pearson_valence,mse_arousal,mae_arousal,r2_arousal,pearson_arousal,mse_liking,mae_liking,r2_liking,pearson_liking,acc_perceived
+0.04033494,0.16134682,0.5116119,0.71781576,0.05100133,0.18273239,0.5228797,0.72316706,0.01637172,0.09932314,0.42710394,0.69707716,0.673352435530086
