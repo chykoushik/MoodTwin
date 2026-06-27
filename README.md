@@ -168,6 +168,16 @@ Depression: model predicts significantly lower valence for MDD patients than con
 
 Parkinson's: predicted optimal tempo correlates negatively with UPDRS-III motor score (r = -0.425, p < 0.001) and all severity groups fall within the clinical RAS range of 90 to 130 bpm
 
+## Ablation Results
+
+| Variant | Valence R² | Arousal R² | Liking R² | Emotion Accuracy |
+|---|---:|---:|---:|---:|
+| Full model | 0.909 | 0.893 | 0.901 | 0.955 |
+| No tempo attention | 0.912 | 0.896 | 0.903 | 0.951 |
+| No mode feature | 0.910 | 0.889 | 0.890 | 0.954 |
+| Persona blind | 0.848 | 0.858 | 0.452 | 0.895 |
+| No motor impairment | 0.901 | 0.886 | 0.854 | 0.948 |
+
 ## File Reference
 
 | File | Description |
@@ -180,6 +190,7 @@ Parkinson's: predicted optimal tempo correlates negatively with UPDRS-III motor 
 | predict_v3.py | Loads ONNX model and runs inference with 8 persona dimensions |
 | 6_validate_depression.py | Clinical validation against Lepping et al. 2016 depression dataset |
 | 7_validate_parkinson.py | Indirect clinical validation against AMP-PD Parkinson's dataset |
+| 9_ablation_study.py | Ablation Study |
 | app_v3.py | Main Streamlit app with all three input modes and full visualization pipeline |
 | extract_video_emotion_fixed.py | DeepFace webcam pipeline used internally by the app |
 | extract_video_emotion_v3.py | Standalone command line script for processing a video file to generate persona CSV |
